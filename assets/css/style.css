@@ -1,0 +1,803 @@
+/*   Theme default css */
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+/* ======font family=========
+font-family: "Inter", sans-serif;
+*/
+
+:root {
+	--thmColor: 000;
+	--textColor: fff;
+
+	--f18: 18px;
+	--f20: 20px;
+	--f22: 22px;
+	--f24: 24px;
+	--f28: 28px;
+	--f30: 30px;
+	--f32: 32px;
+	--f36: 36px;
+	--f40: 40px;
+	--f48: 48px;
+}
+
+body {
+	font-weight: 400;
+	font-size: 16px;
+	margin: 0;
+	padding: 0;
+	font-family: "Inter", sans-serif;
+	font-style: normal;
+}
+
+img {
+	max-width: 100%;
+}
+
+button {
+	cursor: pointer;
+	border: none;
+	padding: 0;
+	background: none;
+}
+
+a:focus,
+button:focus {
+	text-decoration: none;
+	outline: none;
+}
+
+a:focus,
+a:hover {
+	text-decoration: none;
+}
+
+a,
+button {
+	color: inherit;
+	outline: medium none;
+	text-decoration: none;
+}
+
+button:focus,
+input:focus,
+input:focus,
+textarea,
+textarea:focus {
+	outline: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	margin-top: 0px;
+	font-weight: 700;
+	font-style: normal;
+}
+
+h1 a,
+h2 a,
+h3 a,
+h4 a,
+h5 a,
+h6 a {
+	color: inherit;
+}
+
+h1 {
+	font-size: 40px;
+}
+
+h2 {
+	font-size: var(--f36);
+}
+
+h3 {
+	font-size: var(--f32);
+}
+
+h4 {
+	font-size: 22px;
+}
+
+h5 {
+	font-size: 18px;
+}
+
+h6 {
+	font-size: 16px;
+}
+
+ul {
+	margin: 0px;
+	padding: 0px;
+}
+
+li {
+	list-style: none;
+}
+
+/* default-css END 
+================================== */
+
+.box-style {
+	max-width: 1080px;
+	position: relative;
+	margin: auto;
+	overflow: hidden;
+}
+.bg-content {
+	position: relative;
+	z-index: -1;
+}
+.home-bg-1 {
+	position: absolute;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 2;
+	opacity: 0.3;
+	mix-blend-mode: soft-light;
+	top: 1px;
+}
+.home-bg-2 {
+	position: absolute;
+	left: 50%;
+	transform: translateX(-50%);
+	top: 0;
+	width: 100%;
+}
+.container {
+	padding: 0 50px;
+}
+
+/*============ Area Start =============*/
+.service-area {
+	padding: 70px 0;
+}
+
+.logo {
+	margin-bottom: 50px;
+}
+
+.svc__item {
+	background: radial-gradient(96.19% 96.19% at 3.81% 0%, #05417d 0%, #000000 66.72%);
+	display: block;
+	border-radius: 12px;
+	color: #fff;
+	position: relative;
+	padding: 23px 25px;
+	margin-bottom: 40px;
+}
+.svc__item h3 {
+	font-weight: 400;
+	margin-bottom: 16px;
+}
+
+.svc__item p {
+	max-width: 300px;
+	margin: 0;
+	font-size: 20px;
+	line-height: 1.2;
+}
+
+.svc__item i {
+	position: absolute;
+	right: 26px;
+}
+/*============ Area End =============*/
+
+/*============ Area Start =============*/
+.footer-area {
+	background: radial-gradient(50% 50% at 50% 0%, #05417d 0%, #000000 67%);
+	color: #fff;
+	padding: 40px 0 100px;
+	position: relative;
+	z-index: 99;
+}
+
+.footer-content h2 {
+	font-weight: 500;
+	margin-bottom: 60px;
+}
+.Partners-link {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 50px;
+	margin-bottom: 100px;
+}
+
+.Partners-link a {
+	background: linear-gradient(97.57deg, #10addf 0%, #9fffcb 100%);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 110px;
+	width: 300px;
+}
+.Partners-slider {
+	max-width: 800px;
+	margin: auto;
+}
+
+.Partners-slider .owl-prev {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	left: -80px;
+}
+
+.Partners-slider .owl-next {
+	position: absolute;
+	right: 0;
+	top: 50%;
+	transform: translateY(-50%);
+	right: -80px;
+}
+
+.Partners-slider a {
+	height: 60px;
+	display: flex;
+	align-items: center;
+	text-align: center;
+}
+
+.Partners-popup picture {
+	width: 95%;
+	height: 350px;
+	display: block;
+	background: #fff;
+	margin: auto;
+	margin-bottom: 50px;
+}
+
+.Partners-popup picture.w-50 {
+	height: 310px;
+}
+
+.Partners-popup h3 {
+	margin-bottom: 40px;
+}
+/*============ Area End =============*/
+
+/*============toto Area Start =============*/
+.toto-area {
+	color: #fff;
+	padding-top: 70px;
+}
+
+video.sec-bg {
+	position: absolute;
+	top: 0;
+}
+
+.toto__nav {
+	margin-bottom: 150px;
+}
+
+.toto__nav a {
+	border: 1px solid;
+	display: inline-block;
+	height: 48px;
+	align-content: center;
+	font-size: 20px;
+	padding: 0 27px;
+	border: 1px solid transparent;
+	border-image: linear-gradient(95.62deg, #10addf 0%, #9fffcb 100%);
+	border-image-slice: 1;
+	background: transparent;
+	transition: background 0.3s;
+}
+
+.toto__nav a:hover {
+	background: linear-gradient(94.11deg, #10addf 0%, #9fffcb 100%) !important;
+	color: #000000 !important;
+	-webkit-text-fill-color: #000 !important;
+}
+
+.toto__nav a.active {
+	background: linear-gradient(95.31deg, #10addf -3.78%, #9fffcb 105.79%);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+	text-fill-color: transparent;
+}
+
+.toto__nav ul {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 23px;
+}
+.toto-content {
+	height: 900px;
+	position: relative;
+}
+
+.dropdown-content {
+	position: relative;
+	display: inline-block;
+	width: max-content;
+	position: absolute;
+}
+
+.dropdown-content:hover {
+	z-index: 999;
+}
+
+.dropdown-content button {
+	color: #fff;
+	border: none;
+	padding: 10px 20px;
+	border-radius: 6px;
+	cursor: pointer;
+	font-size: 16px;
+	background: linear-gradient(85.95deg, #1990d5 7.12%, #05417d 84.4%);
+	border-radius: 48px;
+	font-size: var(--f24);
+	font-weight: 700;
+	position: relative;
+	z-index: 9;
+	padding: 12px 36px;
+}
+
+.dropdown-content button:before {
+	content: "";
+	position: absolute;
+	width: 26px;
+	height: 26px;
+	border: 1px solid #9fffcb;
+	border-radius: 50%;
+	right: -14px;
+	top: 50%;
+	transform: translateY(-50%);
+}
+
+.dropdown-content button:after {
+	content: "";
+	position: absolute;
+	width: 14px;
+	height: 14px;
+	background: #9fffcb;
+	border-radius: 50%;
+	right: -8px;
+	top: 50%;
+	transform: translateY(-50%);
+}
+
+.dropdown-content ul {
+	list-style: none;
+	padding: 0;
+	position: absolute;
+	left: 0;
+	/* top: 100%; */
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+	overflow: hidden;
+	max-height: 0;
+	opacity: 0;
+	transition: all 0.4s ease;
+	pointer-events: none;
+	width: 100%;
+	background: linear-gradient(126.74deg, #1990d5 -7.4%, #05417d 100%);
+	border-radius: 0 0 28px 28px;
+	padding-top: 50px;
+	top: 41px;
+	z-index: 1;
+	padding-left: 25px;
+	padding-bottom: 20px;
+}
+
+.dropdown-content ul li {
+	margin-bottom: 20px;
+}
+
+.dropdown-content:hover ul {
+	max-height: 500px; /* item বেশি থাকলেও খুলে যাবে */
+	opacity: 1;
+	pointer-events: auto;
+}
+
+.dropdown-content ul li a {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	text-decoration: none;
+	font-size: 21px;
+	transition: background 0.3s;
+}
+
+.dropdown-content ul li a:hover {
+	opacity: 0.5;
+}
+
+.dropdown-content ul li i {
+	display: inline-block;
+	margin-right: 8px;
+	position: relative;
+	top: -2px;
+	flex-shrink: 0;
+}
+
+button.dot-left:after {
+	left: -7px;
+}
+
+button.dot-left:before {
+	left: -13px;
+}
+
+.totoModal .modal-content {
+	background: #041d3e;
+	color: #fff;
+}
+
+.totoModal .modal-fullscreen {
+	height: auto;
+}
+.toto-popup {
+	padding-bottom: 50px;
+}
+.toto-popup-top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 20px 30px 0;
+	position: sticky;
+	top: 0;
+}
+
+a.back-btn {
+	font-weight: 500;
+	font-size: var(--f36);
+	display: flex;
+	align-items: center;
+	gap: 35px;
+}
+.popup-logo {
+	max-width: 180px;
+}
+.toto-popup-content {
+	max-width: 850px;
+	margin: auto;
+}
+.toto-popup-content ul {
+	font-weight: 700;
+}
+
+.toto-popup-content ul li {
+	font-size: 26px;
+	position: relative;
+}
+
+ul.list-disk li:before {
+	width: 8px;
+	height: 8px;
+	content: "";
+	position: absolute;
+	background: #fff;
+	border-radius: 50%;
+	top: 50%;
+	transform: translateY(-50%);
+	left: 0;
+}
+
+ul.list-disk li {
+	padding-left: 20px;
+}
+
+.toto-popup-content h4 {
+	margin: 40px 0;
+	font-size: 26px;
+}
+
+.toto-popup-content p {
+	font-size: 26px;
+	line-height: 1.2;
+	text-align: justify;
+	margin-bottom: 40px;
+}
+
+.toto-popup-content p b {
+	display: block;
+}
+.toto-popup-title {
+	text-align: center;
+	font-size: 88px;
+	margin-bottom: 80px;
+	line-height: 1.2;
+}
+
+.toto-popup-title span {
+	background: -webkit-linear-gradient(88.52deg, #10addf 1.85%, #9fffcb 82.8%);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+}
+
+/*============toto Area End =============*/
+
+/*============Connectivity / Main / GEO Area Start =============*/
+.dropdown-content.GEO button {
+	width: 330px;
+}
+
+.conn-content .dropdown-content button {
+	padding: 9px 40px;
+	font-size: var(--f36);
+}
+
+.conn-content .dropdown-content button:after {
+	width: 20px;
+	height: 20px;
+}
+
+.conn-content .dropdown-content button:before {
+	width: 34px;
+	height: 34px;
+	right: -15px;
+}
+.dropdown-content.Terrestrial button {
+	width: 260px;
+}
+
+.dropdown-content.LEO button {
+	width: 250px;
+}
+
+.dropdown-content.GEO {
+	left: -13px;
+}
+.dropdown-content.Terrestrial {
+	top: 250px;
+	left: 18%;
+}
+.dropdown-content.LEO {
+	right: 14%;
+	top: 165px;
+}
+
+.starlink-kit {
+	max-width: 850px;
+	margin: auto;
+	margin-top: 70px;
+}
+
+.starlink-kit h3 {
+	font-size: 28px;
+	text-align: center;
+	margin-bottom: 50px;
+}
+
+.starlink-kit h3 span {
+	background: -webkit-linear-gradient(322deg, #9fffcb 6.77%, #10addf 50.34%);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+}
+
+.starlink-kit ul {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	font-weight: 700;
+	font-size: 26px;
+	margin-bottom: 50px;
+}
+/*============Connectivity / Main / GEO Area End =============*/
+
+/*============Digital Solutions Area Start =============*/
+
+.dropdown-content.vr-sol {
+	top: 96px;
+	left: 25px;
+}
+
+.dropdown-content.Email-sol {
+	top: 166px;
+	left: 60px;
+}
+
+.dropdown-content.Welfare {
+	top: 236px;
+	left: 152px;
+}
+
+.dropdown-content.Monitoring {
+	top: 305px;
+	left: 148px;
+}
+.dropdown-content.opt-Solutions {
+	right: 125px;
+	top: 305px;
+}
+
+.dropdown-content.net-man {
+	right: 70px;
+	top: 236px;
+}
+
+.dropdown-content.data-tra {
+	top: 0;
+	right: 82px;
+	top: 166px;
+}
+
+.dropdown-content.IoT {
+	right: 90px;
+	top: 96px;
+}
+
+.dropdown-content.IoT button {
+	width: 180px;
+}
+.Digital-content .dropdown-content ul {
+	top: 30px;
+	padding-bottom: 0px;
+}
+.Compatible-icon {
+	font-size: 20px;
+	margin-top: 50px;
+}
+.Compatible-icon ul {
+	display: flex;
+	gap: 42px;
+	justify-content: center;
+	align-items: flex-end;
+}
+/*============Digital Solutions Area End =============*/
+
+/*============Cyber Security Area Start =============*/
+
+.Cyber-content .dropdown-content button {
+	font-size: 24px;
+	padding: 12px 20px;
+}
+
+.dot-center-top:after {
+	left: 50%;
+	transform: translateX(-50%) !important;
+	top: -10px !important;
+	bottom: auto;
+}
+
+button.dot-center-top:before {
+	top: -16px;
+	left: 50%;
+	transform: translateX(-50%);
+}
+.dropdown-content.Consultancy {
+	top: 400px;
+	left: 72px;
+}
+
+.dropdown-content.Consultancy button {
+	width: 233px;
+}
+
+.dropdown-content.Endpoint {
+	top: 320px;
+	left: 334px;
+}
+
+.dropdown-content.Endpoint button {
+	width: 280px;
+}
+
+.dropdown-content.Analytics {
+	right: 0;
+	top: 246px;
+}
+
+.dropdown-content.Analytics button {
+	width: 350px;
+}
+
+.dot-center:after {
+	left: 50%;
+	transform: translateX(-50%) !important;
+	top: auto !important;
+	bottom: -7px;
+}
+
+.dot-center:before {
+	left: 50%;
+	transform: translateX(-50%) !important;
+	bottom: -13px !important;
+	top: auto !important;
+}
+
+.dropdown-content.Firewalls {
+	bottom: 135px;
+	left: 12px;
+}
+
+.dropdown-content.Central {
+	top: 627px;
+	left: 367px;
+}
+
+.dropdown-content.Operations {
+	right: 0;
+	top: 547px;
+}
+/*============Cyber Security Area End =============*/
+
+/*============Equipment Area Start =============*/
+
+.Equipment-content button {
+	font-size: 24px;
+	padding: 12px 36px;
+}
+.dropdown-content.Navigation {
+	top: 410px;
+	left: 118px;
+}
+
+.dropdown-content.Communication {
+	bottom: 193px;
+	right: 40px;
+}
+/*============Equipment Area End =============*/
+
+/*============Safety & Compliance / Main Area Start =============*/
+
+.dropdown-content.Iridium {
+	top: 413px;
+}
+
+.dropdown-content.Surveys {
+	top: 338px;
+	left: 132px;
+}
+
+.dropdown-content.LRIT {
+	top: 290px;
+	left: 555px;
+}
+
+.dropdown-content.FuelEU {
+	right: 0;
+	top: 290px;
+}
+
+.dropdown-content.EEXI-CII {
+	top: 450px;
+	right: 25px;
+}
+
+.dropdown-content.MRV {
+	top: 523px;
+	right: 210px;
+}
+
+.dropdown-content.ETS {
+	top: 577px;
+	left: 359px;
+}
+
+.dropdown-content.ShaPoLi {
+	top: 617px;
+	left: 175px;
+}
+/*============Safety & Compliance / Main Area End =============*/
+
+/*============Technical Area Start =============*/
+
+.dropdown-content.Coordination {
+	top: 350px;
+	left: 40px;
+}
+
+.dropdown-content.Shore {
+	top: 559px;
+	right: 50px;
+}
+/*============Technical Area End =============*/
+
+/*============ Area Start =============*/
+
+/*============ Area End =============*/
+
+/*============ Area Start =============*/
+
+/*============ Area End =============*/
